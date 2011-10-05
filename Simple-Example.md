@@ -27,4 +27,6 @@
         }
     }
 
+### Usage
 
+    C:\>ConsoleApplication.exe /Toggle /Number 3
